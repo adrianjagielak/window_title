@@ -1,0 +1,46 @@
+name: window_title
+description: "Set the window, browser tab and app switcher title at runtime, with a WindowTitle widget that follows your navigation."
+version: 1.0.0
+repository: https://github.com/adrianjagielak/window_title
+issue_tracker: https://github.com/adrianjagielak/window_title/issues
+
+topics:
+  - window
+  - title
+  - navigation
+  - desktop
+  - web
+
+environment:
+  sdk: ^3.13.0
+  flutter: '>=3.27.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  web: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: dev.adrianjagielak.window_title
+        pluginClass: WindowTitlePlugin
+      ios:
+        pluginClass: WindowTitlePlugin
+      linux:
+        pluginClass: WindowTitlePlugin
+      macos:
+        pluginClass: WindowTitlePlugin
+      windows:
+        pluginClass: WindowTitlePluginCApi
+      web:
+        pluginClass: WindowTitleWeb
+        fileName: src/platform/web_plugin.dart
